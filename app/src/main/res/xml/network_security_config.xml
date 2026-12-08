@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">rickandmortyapi.com</domain>
+
+        <pin-set>
+            <pin digest="SHA-256">4HQtdsbE14lqcEw5YHG4JVx5rHWfpCmS09cZ0yfVd4U=</pin>
+        </pin-set>
+    </domain-config>
+
+    <debug-overrides>
+        <trust-anchors>
+            <certificates
+                src="user"
+                overridePins="false" />
+        </trust-anchors>
+    </debug-overrides>
+
+</network-security-config>
